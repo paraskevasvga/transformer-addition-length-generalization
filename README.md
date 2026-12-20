@@ -31,3 +31,8 @@ python make_addition_data.py --out data --seed 0
 The results archive includes predictions, training histories, evaluation metadata, the three E3 checkpoints and extended evaluation outputs. The pilot and E0–E2 checkpoints are not included. Overwrite guards protect existing experiments; the saved E0 assertion reflects an attempted repeat evaluation, followed by successful recovery of the original results.
 
 The original pilot selected 22,000 updates for all main experiments. Fresh runs may differ across hardware/software, and the notebooks check the recorded pilot budget. All error-analysis cells have been rerun successfully using the archived predictions; full fresh GPU retraining has not been independently verified.
+
+## Research Materials
+
+- [Research Report](Report.pdf)
+- [Presentation](Length_Generalization_PhD_Interview_Final.pptx)
